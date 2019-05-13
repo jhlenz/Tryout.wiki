@@ -1,1 +1,1 @@
-To complete this tutorial, you need MATLAB and Internet accesse.
+To complete this tutorial, you need MATLAB and internet accesse.
